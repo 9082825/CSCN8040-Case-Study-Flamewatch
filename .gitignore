@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+.wildfire_env/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Data folder
+Data/
+
+# OS
+.DS_Store
+Thumbs.db
